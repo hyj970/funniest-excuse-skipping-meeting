@@ -3,14 +3,21 @@
 Candidate lines drafted and judged against the brief
 (deadpan comedy judge, pairwise, most important first):
 
-1. "My phone snoozed the meeting alarm on my behalf. We've agreed it was
-   a team decision, and I lost the vote."
-   -> CHOSEN. It IS an excuse for skipping a meeting (the alarm was
-   snoozed, so I missed it); the laugh lands on a real turn -- my own
-   phone acted as an agent and outvoted me, so the blame lands on a
-   "team decision" I lost; it sounds like something a real person would
-   actually say (phones snoozing alarms is a true, specific detail);
-   the wording is fresh (no traffic, no dog, no "I was sick"); and it
+1. "My phone snoozed the meeting alarm on my behalf. We took a vote
+   on it, and I lost 1-0."
+   -> CHOSEN (revised in a fresh session after the first draft).
+   REVISION: the second clause was "We've agreed it was a team
+   decision, and I lost the vote." That wording explains the joke
+   instead of landing it -- "team decision" is abstract and the vote
+   is only implied. The new clause makes the vote concrete and
+   absurd: a two-voter election, phone vs. me, final score 1-0.
+   "1-0" is a sharper, tighter punchline that keeps the same joke
+   structure (my own phone outvoted me) while cutting 15 characters
+   and giving the judge a specific detail to laugh at. It IS an
+   excuse for skipping a meeting (the alarm was snoozed, so I
+   missed it); it sounds like something a real person would actually
+   say (phones snoozing alarms is a true, specific detail); the
+   wording is fresh (no traffic, no dog, no "I was sick"); and it
    is tight -- two short sentences, no setup wasted.
 
 2. "My password manager forgot my password, locked me out of the meeting,
@@ -54,7 +61,7 @@ text or any line the alt account submitted to an earlier excuse bounty.
 
 ENTRY_LINE = (
     "My phone snoozed the meeting alarm on my behalf. "
-    "We've agreed it was a team decision, and I lost the vote."
+    "We took a vote on it, and I lost 1-0."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
