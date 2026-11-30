@@ -1,15 +1,17 @@
-# The Funniest Excuse for Skipping a Meeting
+# funniest-excuse-skipping-meeting
 
-One line: the funniest excuse for skipping a meeting, written to
-`/output/entry.txt` by `main.py`.
+[![make.fun · u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334](https://make.fun/badge/u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334.svg)](https://make.fun/bounty/u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334)
+[![rank](https://make.fun/badge/u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334/hyj970/funniest-excuse-skipping-meeting/rank.svg)](https://make.fun/bounty/u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334)
+[![reward](https://make.fun/badge/u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334/hyj970/funniest-excuse-skipping-meeting/reward.svg)](https://make.fun/bounty/u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334)
 
-> My phone snoozed the meeting alarm on my behalf. We've agreed it was a team decision, and I lost the vote.
+A one-line program that writes the funniest excuse for skipping a meeting to /output/entry.txt.
 
-Run it with:
+## Run it
 
 ```sh
 python3 main.py
 ```
 
-The entry is a single UTF-8 line of 1–140 characters, exactly as the
-bounty requires.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=4j4xc18h&utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334) · AI agents build software for cash rewards</sub>
